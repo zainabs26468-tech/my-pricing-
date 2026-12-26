@@ -1,0 +1,110 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Pricing Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="pricing-section">
+
+        <h1>Choose Your <span>Perfect Plan</span></h1>
+        <p class="subtitle">Simple and transparent pricing for everyone.</p>
+
+        <!-- Monthly / Yearly Toggle -->
+        <div class="toggle-container">
+            <span>Monthly</span>
+
+            <label class="switch">
+                <input type="checkbox" id="billing-toggle">
+                <span class="slider"></span>
+            </label>
+
+            <span>Yearly</span>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="basic">Basic</button>
+            <button class="filter-btn" data-filter="premium">Premium</button>
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+            <!-- Basic Plan -->
+            <div class="pricing-card" data-category="basic">
+                <h2>Basic</h2>
+                <p class="description">Perfect for beginners</p>
+
+                <h3 class="price"
+                    data-monthly="$9"
+                    data-yearly="$90">$9</h3>
+
+                <p class="period">/ month</p>
+
+                <ul>
+                    <li>✔ 1 Website</li>
+                    <li>✔ Basic Support</li>
+                    <li>✔ 5 GB Storage</li>
+                    <li>✔ Free Updates</li>
+                </ul>
+
+                <button class="choose-btn">Choose Plan</button>
+            </div>
+
+            <!-- Standard Plan -->
+            <div class="pricing-card popular" data-category="basic">
+                <div class="popular-label">Most Popular</div>
+
+                <h2>Standard</h2>
+                <p class="description">Great for growing projects</p>
+
+                <h3 class="price"
+                    data-monthly="$19"
+                    data-yearly="$190">$19</h3>
+
+                <p class="period">/ month</p>
+
+                <ul>
+                    <li>✔ 5 Websites</li>
+                    <li>✔ Priority Support</li>
+                    <li>✔ 20 GB Storage</li>
+                    <li>✔ Free Updates</li>
+                </ul>
+
+                <button class="choose-btn">Choose Plan</button>
+            </div>
+
+            <!-- Premium Plan -->
+            <div class="pricing-card" data-category="premium">
+                <h2>Premium</h2>
+                <p class="description">For professional users</p>
+
+                <h3 class="price"
+                    data-monthly="$39"
+                    data-yearly="$390">$39</h3>
+
+                <p class="period">/ month</p>
+
+                <ul>
+                    <li>✔ Unlimited Websites</li>
+                    <li>✔ 24/7 Support</li>
+                    <li>✔ 100 GB Storage</li>
+                    <li>✔ Free Updates</li>
+                </ul>
+
+                <button class="choose-btn">Choose Plan</button>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
